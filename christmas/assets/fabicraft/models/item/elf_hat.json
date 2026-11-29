@@ -1,5 +1,5 @@
 {
-	"parent": "minecraft:item/santa_hat",
+	"parent": "fabicraft:item/santa_hat",
 	"textures": {
 		"0": "block/white_wool",
 		"1": "block/green_concrete",

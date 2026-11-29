@@ -49,8 +49,6 @@
     "instrument=chime,note=23":
     { "model": "fabicraft:block/present_23" },
     "instrument=chime,note=24":
-    { "model": "fabicraft:block/present_24" },
-
-    "":  { "model": "block/note_block" }
+    { "model": "fabicraft:block/present_24" }
   }
 }

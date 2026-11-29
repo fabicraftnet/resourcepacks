@@ -1,55 +1,55 @@
 {
   "variants": {
     "instrument=custom_head":
-      { "model": "block/custom_note" },
+      { "model": "fabicraft:block/custom_note" },
     "instrument=chime,note=1":
-    { "model": "block/joulu_1" },
+    { "model": "fabicraft:block/present_1" },
     "instrument=chime,note=2":
-    { "model": "block/joulu_2" },
+    { "model": "fabicraft:block/present_2" },
     "instrument=chime,note=3":
-    { "model": "block/joulu_3" },
+    { "model": "fabicraft:block/present_3" },
     "instrument=chime,note=4":
-    { "model": "block/joulu_4" },
+    { "model": "fabicraft:block/present_4" },
     "instrument=chime,note=5":
-    { "model": "block/joulu_5" },
+    { "model": "fabicraft:block/present_5" },
     "instrument=chime,note=6":
-    { "model": "block/joulu_6" },
+    { "model": "fabicraft:block/present_6" },
     "instrument=chime,note=7":
-    { "model": "block/joulu_7" },
+    { "model": "fabicraft:block/present_7" },
     "instrument=chime,note=8":
-    { "model": "block/joulu_8" },
+    { "model": "fabicraft:block/present_8" },
     "instrument=chime,note=9":
-    { "model": "block/joulu_9" },
+    { "model": "fabicraft:block/present_9" },
     "instrument=chime,note=10":
-    { "model": "block/joulu_10" },
+    { "model": "fabicraft:block/present_10" },
     "instrument=chime,note=11":
-    { "model": "block/joulu_11" },
+    { "model": "fabicraft:block/present_11" },
     "instrument=chime,note=12":
-    { "model": "block/joulu_12" },
+    { "model": "fabicraft:block/present_12" },
     "instrument=chime,note=13":
-    { "model": "block/joulu_13" },
+    { "model": "fabicraft:block/present_13" },
     "instrument=chime,note=14":
-    { "model": "block/joulu_14" },
+    { "model": "fabicraft:block/present_14" },
     "instrument=chime,note=15":
-    { "model": "block/joulu_15" },
+    { "model": "fabicraft:block/present_15" },
     "instrument=chime,note=16":
-    { "model": "block/joulu_16" },
+    { "model": "fabicraft:block/present_16" },
     "instrument=chime,note=17":
-    { "model": "block/joulu_17" },
+    { "model": "fabicraft:block/present_17" },
     "instrument=chime,note=18":
-    { "model": "block/joulu_18" },
+    { "model": "fabicraft:block/present_18" },
     "instrument=chime,note=19":
-    { "model": "block/joulu_19" },
+    { "model": "fabicraft:block/present_19" },
     "instrument=chime,note=20":
-    { "model": "block/joulu_20" },
+    { "model": "fabicraft:block/present_20" },
     "instrument=chime,note=21":
-    { "model": "block/joulu_21" },
+    { "model": "fabicraft:block/present_21" },
     "instrument=chime,note=22":
-    { "model": "block/joulu_22" },
+    { "model": "fabicraft:block/present_22" },
     "instrument=chime,note=23":
-    { "model": "block/joulu_23" },
+    { "model": "fabicraft:block/present_23" },
     "instrument=chime,note=24":
-    { "model": "block/joulu_24" },
+    { "model": "fabicraft:block/present_24" },
 
     "":  { "model": "block/note_block" }
   }

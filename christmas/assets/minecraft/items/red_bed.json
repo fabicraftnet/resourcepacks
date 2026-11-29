@@ -4,17 +4,17 @@
     "property": "minecraft:custom_model_data",
     "cases": [
       {
-        "when": "tonttu",
+        "when": "santa_hat",
         "model": {
           "type": "minecraft:model",
-          "model": "item/tonttu"
+          "model": "fabicraft:item/santa_hat"
         }
       },
       {
-        "when": "tonttu2",
+        "when": "elf_hat",
         "model": {
           "type": "minecraft:model",
-          "model": "item/tonttuvihree"
+          "model": "fabicraft:item/elf_hat"
         }
       }
     ],

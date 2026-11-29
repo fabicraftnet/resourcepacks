@@ -1,0 +1,7 @@
+{
+  "parent": "fabicraft:block/advent_present",
+  "textures": {
+		"0": "fabicraft:block/present_24",
+		"particle": "fabicraft:block/present_24"
+	}
+}

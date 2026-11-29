@@ -4,10 +4,10 @@
     "property": "minecraft:custom_model_data",
     "cases": [
       {
-        "when": "ripuste",
+        "when": "garland",
         "model": {
           "type": "minecraft:model",
-          "model": "item/ripuste"
+          "model": "fabicraft:item/garland"
         }
       }
     ],

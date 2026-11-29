@@ -1,10 +1,6 @@
 {
 	"format_version": "26.3",
 	"credit": "Made with Blockbench",
-	"textures": {
-		"0": "block/joulu_24",
-		"particle": "block/joulu_24"
-	},
 	"elements": [
 		{
 			"from": [0, 0, 0],

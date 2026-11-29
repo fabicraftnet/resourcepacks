@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "minecraft:block/joulu_9"
+    "all": "fabicraft:block/present_8"
   }
 }

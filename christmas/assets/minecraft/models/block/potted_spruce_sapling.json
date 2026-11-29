@@ -5,7 +5,7 @@
 		"0": "block/flower_pot",
 		"1": "block/spruce_log",
 		"2": "block/spruce_leaves",
-		"3": "block/star",
+		"3": "fabicraft:block/star",
 		"particle": "block/flower_pot"
 	},
 	"elements": [
